@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tangent and Secant Applet</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="applet" aria-label="Tangent and secant applet">
+      <section class="graph-wrap" aria-label="Graph">
+        <canvas id="graph" width="1200" height="600"></canvas>
+      </section>
+
+      <section class="control-panel" aria-label="Controls">
+        <div class="checks">
+          <label><input id="adjustCurve" type="checkbox"> <span>Adjust curve</span></label>
+          <label><input id="movePoint" type="checkbox" checked> <span>Move point</span></label>
+          <label><input id="adjustSecant" type="checkbox" checked> <span>Adjust secant</span></label>
+        </div>
+
+        <div class="readouts">
+          <div>Slope of tangent: <strong id="tangentSlope">0</strong></div>
+          <div class="secant-readout">Slope of secant: <strong id="secantSlope">0</strong></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
